@@ -1,6 +1,6 @@
 <div align="center">
   <h3>Kunal Pandhare</h3>
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=17&amp;duration=2000&amp;pause=1600&amp;color=8275DF&amp;center=true&amp;vCenter=true&amp;width=380&amp;height=26&amp;lines=Software+Developer;Aspiring+AI+Engineer;Exploring+AI+Agents" alt="Software Developer | Aspiring AI Engineer | Exploring AI Agents">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=500&amp;size=17&amp;duration=2000&amp;pause=1600&amp;color=8275DF&amp;center=true&amp;vCenter=true&amp;width=380&amp;height=26&amp;lines=Software+Developer;Aspiring+AI+Engineer;Exploring+AI+Agents" alt="| Full Stack Developer | Software Developer | Aspiring AI Engineer | Exploring AI Agents">
   <br>
   <sub>Goa, India &nbsp; · &nbsp; Open to software development and entry-level AI roles</sub>
 </div>
